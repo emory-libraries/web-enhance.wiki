@@ -79,7 +79,9 @@ You can see the status of a request by looking at the column where it is located
 
 **In Review:** issues in this column are being reviewed by LTDS staff.
 
-**Icebox:** issues in this column have been reviewed, but present significant challenges to implement and will be reviewed again at a later date. 
+**Icebox:** issues in this column have been reviewed, but either do not align with the product roadmap or present significant challenges to implement and may be reviewed again at a later date. 
+
+**Blocked:** issues in this column have been reviewed, but present significant challenges or costs to implement and will be reviewed again at a later date.
 
 **Prioritized:** issues in this column have been prioritized to implement. Their labels and comments will indicate a projected timeframe for implementation. They will either be addressed as part of ongoing product maintenance or a longer term Libraries Roadmap project.
 
